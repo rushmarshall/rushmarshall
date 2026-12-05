@@ -20,12 +20,12 @@ I work at the intersection of climate science, hydrology, remote sensing, and en
 
 <p align="center">
 <!-- STATS:START -->
-<img src="https://img.shields.io/badge/Citations-187%2B-0e7490?style=flat-square" alt="Citations: 187+"/>&nbsp;
+<img src="https://img.shields.io/badge/Citations-190%2B-0e7490?style=flat-square" alt="Citations: 190+"/>&nbsp;
 <img src="https://img.shields.io/badge/h--index-4-0891b2?style=flat-square" alt="h-index: 4"/>&nbsp;
 <img src="https://img.shields.io/badge/i10--index-3-0284c7?style=flat-square" alt="i10-index: 3"/>&nbsp;
 <img src="https://img.shields.io/badge/Publications-6-0f766e?style=flat-square" alt="Publications: 6"/>&nbsp;
 <img src="https://img.shields.io/badge/P.E.-Licensed-d97706?style=flat-square" alt="P.E.: Licensed"/>
-<br><sub>Google Scholar, November 2026 · <a href="https://scholar.google.com/citations?user=uck5WJAAAAAJ">verify</a></sub>
+<br><sub>Google Scholar, December 2026 · <a href="https://scholar.google.com/citations?user=uck5WJAAAAAJ">verify</a></sub>
 <!-- STATS:END -->
 </p>
 
